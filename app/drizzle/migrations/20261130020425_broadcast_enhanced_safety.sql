@@ -1,0 +1,1 @@
+ALTER TABLE "SystemSettings" ADD COLUMN "broadcastEnhancedSafety" boolean DEFAULT true NOT NULL;
